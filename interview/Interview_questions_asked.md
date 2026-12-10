@@ -96,7 +96,7 @@ its strengths and gaps.
 
 **Status:** 🔶 (prepared, not yet said aloud)
 
-## Real interview: [company], Oct 19
+## Real interview: [Shine.com], Oct 19
 
 ### How can we increase candidate engagement on the platform? [2026-10-19]
 **A (what I'd say now):**
@@ -119,3 +119,82 @@ its strengths and gaps.
    change actually brings people back.
 
 **Status:** 🔶
+
+### Guesstimate: launching an Uber-like ride service in Mumbai (no other cab/ride service exists). How many rides booked by customers per day? [2026-10-27]
+**What I said:** (fill in from memory, or "Don't remember")
+
+**A (what I'd say now):** (DRILL SUN DEC 13 BEFORE READING THIS)
+1. **Clarify:** Steady state or launch year? Cars only? Mumbai city or the whole MMR?
+   "No other cab" means no app cabs, but do local trains, buses, autos and black-yellow
+   taxis still exist? (Assume yes. They're the competition.)
+2. **Approach:** demand side, because there's no existing supply to count from.
+3. **Numbers (all ASSUMPTIONS, said out loud):**
+   - Mumbai city population ≈ 1.3 crore
+   - Age 15–65 ≈ 70% → ~90 lakh
+   - Can afford a ₹200–300 ride ≈ 40% → ~36 lakh
+   - Trips per person per day ≈ 2 → ~72 lakh trips
+   - Share by app cab at steady state ≈ 10% (local trains and buses dominate Mumbai)
+     → **~7 lakh rides/day**
+   - Launch year: ~25% of steady state → **~1.5–2 lakh rides/day**
+4. **Sanity check (supply side):** a car does ~12 rides/day → 7 lakh ÷ 12 ≈ 60k cars.
+   That's plausible for a city Mumbai's size.
+5. **What moves the number most:** the mode-share assumption (10%). I'd test it with
+   a survey or by comparing with a similar city where ride-hailing exists.
+
+**Status:** 🔶 (prepared, not yet said aloud)
+
+## Real interview: ClearTax, [date]
+
+### How would you control traffic in a city like Bengaluru? [date]
+**What I said:** (fill in from memory, or "Don't remember")
+
+**A (what I'd say now):** (DRILL SUN DEC 13 BEFORE READING THIS)
+1. **Clarify the goal + metric:** reduce peak-hour travel time? Measure = average
+   peak travel time on the top 10 corridors (e.g. ORR, Silk Board), from Google Maps data.
+2. **Structure: traffic = too many vehicles × not enough capacity × poor flow:**
+   - **Fewer vehicles (demand):** staggered office hours / WFH days for ORR tech
+     parks; congestion pricing in CBD/ORR; higher parking charges.
+   - **Shift to shared transport:** metro expansion + last-mile (feeder buses, bike
+     taxis); more frequent BMTC buses; dedicated bus lanes on ORR; company shuttles.
+   - **Better flow (efficiency):** adaptive traffic signals; redesigning the worst
+     junctions; quick towing of breakdowns; fixing potholes and waterlogging;
+     enforcement of wrong-side driving and illegal parking.
+3. **Prioritise by impact × cost × time:**
+   - Quick wins (weeks): signals, enforcement, staggered hours with big employers
+   - Medium (months): bus lanes, feeder buses
+   - Long (years): metro lines
+4. **Measure:** pilot on one corridor and compare with a similar corridor without the
+   change (DiD). Track peak travel time + bus/metro ridership.
+5. **Risk:** induced demand. New road capacity fills up again, so prefer demand
+   and shared-transport fixes over just widening roads.
+
+**Status:** 🔶 (prepared, not yet said aloud)
+
+### Amazon removed "Add to Cart"; only "Buy Now" remains. Sales went up 5% the next week. How do you find out what actually caused the increase? [date]
+**What I said:** (fill in from memory, or "Don't remember")
+
+**A (what I'd say now):** (FRI DEC 11 TIMED CASE FIRST, BEFORE READING THIS)
+1. **Clarify:** Sales = revenue or orders? Which week vs which? App, web, or both?
+   All categories? Rolled out to everyone at once, or as an A/B test with a holdout?
+   Anything else that week (sale event, festival, marketing, price changes)?
+   Any tracking/data change?
+2. **Tree:** sales = visitors × conversion rate × average order value (AOV).
+   Expectation: Buy Now makes buying faster, so conversion should go UP, but people
+   buy single items instead of baskets, so AOV may go DOWN. Check which one moved.
+3. **Auto-checks:** same days of the week? Same week last year (festival / sale
+   timing)? Category mix? Size every other change that happened that week.
+4. **Hypotheses → cut:**
+   - Button change → if there's an A/B holdout, compare test vs control (gap = effect).
+   - No holdout → DiD: compare with a group that didn't get the change (e.g. web if
+     only the app changed, or a similar market), or with last year's same-week growth.
+   - Seasonality/sale → compare with last year + check whether all groups rose equally.
+5. **Step 6:**
+   - **Conclusion:** before/after alone can't prove the button caused +5%.
+   - **Action:** run a proper A/B test with a holdout for 2–4 weeks.
+   - **Measure:** primary = net revenue per visitor (after returns/cancellations);
+     secondary = conversion, AOV, items per order; guardrails = return rate,
+     cancellations, repeat purchase rate.
+   - **Risk:** a novelty effect (week 1 isn't the long run); losing multi-item
+     shoppers (e.g. grocery); impulse buys → more returns.
+
+**Status:** 🔶 (prepared, not yet said aloud)
