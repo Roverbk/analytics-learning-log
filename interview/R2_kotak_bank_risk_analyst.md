@@ -4,9 +4,17 @@
 1. **Which branch are you from?**
    - Said: Electronics and Electrical Engineering.
 2. **Rate yourself on SQL, Python, ML, statistics, probability and numerical calculation.**
-   - Said: not good with ML; one mostly theory course (linear/logistic regression, neural networks), needs revision.
-   - Better: "About 5 in ML. I can explain logistic regression and the metrics from my fraud project. I'm weaker on derivations and neural networks, and I'm revising those now."
-
+   - Said:
+     - SQL: 5/5
+     - Python: 3-4/5 (used in projects, not at work)
+     - Maths, statistics, probability, calculations: good
+     - ML: learnt in a course, but not really used
+   - Problem: SQL 5/5, then missed the join question. Statistics "good", then didn't know the t value. ML "not really used" contradicts my fraud project.
+   - Better (out of 5):
+     - SQL: "4. I'm comfortable with joins, window functions and CTEs, and I practise regularly."
+     - Python: "3. I've used pandas and scikit-learn in projects, not at work."
+     - Statistics: "3. I know the basics and I'm strengthening hypothesis testing."
+     - ML: "2 to 3. I covered regression and neural networks in a course, and applied classification models in my fraud detection project. I'm revising the maths behind them."
 ### SQL
 3. **Given two single-column tables, how many rows will INNER JOIN and LEFT JOIN return?**
    - Values given: ___
